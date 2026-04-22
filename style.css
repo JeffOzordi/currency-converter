@@ -1,0 +1,101 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-input: #334155;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --border-color: #475569;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    padding: 2rem 3rem;
+    background-color: var(--bg-primary);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-primary);
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--bg-secondary);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+label {
+    display: block;
+    color: var(--text-secondary);
+}
+
+input,
+select {
+    border: 1px solid var(--border-color);
+    outline: none;
+    border-radius: 4px;
+    background: var(--bg-input);
+    color: var(--text-primary);
+    width: 100%;
+    padding: .8rem 1.2rem;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--accent-hover);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    width: 100%;
+    padding: .8rem 1.2rem;
+    background: var(--accent-primary);
+    color: var(--text-primary);
+    border: none;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    outline: none;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background: var(--accent-hover);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+#result {
+    text-align: center;
+    color: var(--text-primary);
+    margin-top: 1rem;
+}
